@@ -2,6 +2,8 @@
 
 A beautiful, minimalist timer app with a beating heart. Built with Tauri for a tiny ~5MB executable!
 
+(To be honest, it isn't very beautiful, but it works.)
+
 ## ⬇️ Download
 
 **[Download the latest Windows release here](https://github.com/elmer-online/Monica-s-Minute-Mangler/releases/latest)**
